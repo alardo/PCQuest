@@ -17,7 +17,7 @@ ttt  */
     top:0;
     height: 100%;
     width: 100%;
-    background-image: url("glitch.gif");
+    background-image: url("res/glitch.gif");
     opacity: 0.1;
     z-index: 3;
     
@@ -35,7 +35,7 @@ ttt  */
       
   }
   .ui-dialog-title{
-background-image: url("alert.ico");
+background-image: url("res/alert.ico");
         background-position: left;
   background-repeat: no-repeat;
   background-size: contain;
@@ -82,7 +82,7 @@ background-image: url("alert.ico");
           margin-top:2px;
           width:20%;
           height: 70%;
-          background-image: url("computer.ico");
+          background-image: url("res/computer.ico");
           background-position:left;
   background-repeat: no-repeat;
   background-size: contain;
@@ -111,7 +111,7 @@ background-image: url("alert.ico");
       #trash{
           width: 100%;
           height: 100%;
-          background-image: url("trash.ico");
+          background-image: url("res/trash.ico");
           background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -120,7 +120,7 @@ background-image: url("alert.ico");
    #fold, #fold2, #fold1, #txt1,#txt2,#txt3,#img1,#img2,#img3, #img4, #voip, #edit{
           width: 100%;
           height: 100%;
-          background-image: url("folder.ico");
+          background-image: url("res/folder.ico");
           background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -147,7 +147,7 @@ background-image: url("alert.ico");
         position:absolute;
         bottom: 4%;
         right: 1%;
-        background-image: url("clippy.png");
+        background-image: url("res/clippy.png");
         background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -171,24 +171,24 @@ background-image: url("alert.ico");
       }
      #txt1, #txt2, #txt3{
          
-         background-image: url("text.ico");
+         background-image: url("res/text.ico");
      }
      
      #img1{
-         background-image: url("jpg.ico");
+         background-image: url("res/jpg.ico");
          
      }
       #img2, #img4{
-         background-image: url("exec.ico");
+         background-image: url("res/exec.ico");
      }
      #img3{
-       background-image: url("code.ico");
+       background-image: url("res/code.ico");
      }
            #voip{
-         background-image: url("voip.ico");
+         background-image: url("res/voip.ico");
      }
       #edit{
-         background-image: url("edit.ico");
+         background-image: url("res/edit.ico");
      }
      #edi{
        display: none;
@@ -199,7 +199,7 @@ background-image: url("alert.ico");
      #inter{
           width: 100%;
           height: 100%;
-          background-image: url("internet1.ico");
+          background-image: url("res/internet1.ico");
           background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -208,7 +208,7 @@ background-image: url("alert.ico");
      #email{
           width: 100%;
           height: 100%;
-          background-image: url("email1.ico");
+          background-image: url("res/email1.ico");
           background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -319,13 +319,13 @@ background-image: url("alert.ico");
           color: red;
           position: absolute;
           display: none;
-          left: auto;
+          left: 25%;
           top:60%;
-          text-align: center;
+          text-align: left;
       }
       #end1{
         color:  black;
-        left: 20%;
+        left: 25%;
       }
       #begin{
         color: lightgrey;

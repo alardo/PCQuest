@@ -140,14 +140,14 @@ var a = document.getElementById("ahah");
             
           }else if(clicked == 'txt2'){
             
-            al.html('11.2: Passeword set.<br>11.3: Trash Bin Encrypted.<br>11.4: Trying Decrypting.<br>11.5: Wrong Password, "FJ12Y8". 2 Try left.<br> 11.6: Wrong Password, "FJ12U9". 1 Try left.<br>11.7 Correct Password, Decrypting Successfully.');
+            al.html('11.2: Passeword set.<br>11.3: Trash Bin Encrypted.<br>11.4: Trying Decrypting.<br>11.5: Wrong Password, "FJ12Y8". 2 Try left.<br> 11.6: Wrong Password, "FJ12U9". 1 Try left.<br>11.7 Correct Password "FJ12U8", Decrypting Successfully.');
             
           }else if(clicked =='txt3'){
             al.html('Today is the day, for my fault, I risked to lose everything. The Trash Bin Security Level, for a typo in inserting the password, almost ereased all my work. I\'m scared till now.<br><br>My work is going well, everything seems ok. Just I pray to not be caught by.<br>');
             
           }else if(clicked=='img1'){
      
-     al.html("<img src='us.jpg' width='60%' height='60%'/>");
+     al.html("<img src='res/us.jpg' width='60%' height='60%'/>");
      
     }else if (clicked=='img2' && codeprog1 == 1){
      codeprog1 = 2;
@@ -167,7 +167,7 @@ var a = document.getElementById("ahah");
         
       }else{
           
-          al.html('Connection to filesystem lost.');
+          //al.html('Connection to filesystem lost.');
       }
          // err.html('No program to open such file!');
       al.dialog('open');
@@ -208,16 +208,16 @@ var a = document.getElementById("ahah");
     $('#dialogal').html("<h4>UnitedUNI.edu</h4><p>Here in this Website all the university<br> students can place their own work for the exams<br>Follow this link -> http://www.uniteduni.edu/upload</p>");
     $('#dialogal').dialog('open');
   }else if(url=='http://www.uniteduni.edu/upload'){
-    $('#dialogal').html("<h4>UnitedUNI.edu</h4><p>Paste here the local reference to the file you want to upload and hit enter</p>");
+    $('#dialogal').html("<h4>UnitedUNI.edu</h4><p>Paste here (on the URL address bar) only the local reference to the file you want to upload and hit enter</p>");
     $('#dialogal').dialog('open');
   }else if(url== 'http://www.microsoft.com/becomeoneofus' && codeprog1 == 6){
-    $('#dialogal').html("<h4>Microsoft Windows: Join us!!!</h4><p>If you want to install our system in you machine, the first thing you need to do, is to format your Hard Drive, and backup you personal data. To do so, once you had saved all important file to another drive, launch the command:<br>format *name of the drive*;<br>for example<br>format C;</p>");
+    $('#dialogal').html("<h4>Microsoft Windows: Join us!!!</h4><p>If you want to install our system in you machine, the first thing you need to do, is to format your Hard Drive, and backup you personal data. To do so, once you had saved all important file to another drive, launch the command:<br>format *name of the drive*;<br>for example<br>format C</p>");
     $('#dialogal').dialog('open');
     codeprog1=7;
   }else if(url == '0://Files/mywork.exec' && codeprog1==2){
     codeprog1 = 3;
-    $('#dialogal').html("<h4>UnitedUNI.edu</h4><p>File successfully uploaded</p>");
-    $('#dialogal').dialog('open');
+    //$('#dialogal').html("<h4>UnitedUNI.edu</h4><p>File successfully uploaded</p>");
+    $('#dialogal').dialog('close');
     $('#forew').toggle('fade',3000);
     $('#end1').html('Some months later,<br> something happens...');
     $('#end1').toggle('fade',2000);
@@ -238,8 +238,7 @@ var a = document.getElementById("ahah");
     $('#dialogal').dialog('open');
   }
   }
-  function serc2()
-  {
+  function serc2(){
       var url = $('#url2').val();
       if(url=='0://Files/mywork.exec'){
         $('#dialogal').html('That\'s me, code of my code.');
@@ -262,52 +261,17 @@ var a = document.getElementById("ahah");
         $("#mecode").show();
         $('#dialogal').html('File Executed.');
         $('#dialogal').dialog('open');
-      }else if(url=='0://Files/destroyme.code' && codeprog1 == 8){
-
-      $('#end').html('End N.2:<br>Dear, Mr. Smith:<br>All we can do (maybe not enough but) was done to stop Clippy. In the future our story will be not remebered. But Clippy will be not, too. Have an happy life, away, do it for me, from the keyboard...<br>Your, John.');
-     $('#end').toggle('fade',2000);
-      $('#prog').toggle('fade',3000);
-      $('#prog').progressbar('value', 0);
-      $('#prog').addClass('progressbar');
-      $('#fore').toggle('fade',3000);
-        
-      }else if(url=='0://Files/destroyme.code' && codeprog1 == 2){
-     // $('#logo').toggle('fade', 5000);
-     //$('#dialog').dialog('close');
-     $('#end').html('End N.1:<br>Good Luck, Mr. Smith:<br>The virus it\'s gone forever.<br>Are you brave enough, to tell us it\'s been a good choice?');
-     $('#end').toggle('fade',2000);
-      $('#prog').toggle('fade',3000);
-      $('#prog').progressbar('value', 0);
-      $('#prog').addClass('progressbar');
-      $('#fore').toggle('fade',3000);
-      
-      
-      function prog3(){
-    
-    if($('#prog').progressbar('value') < 1){
-        
-        //$('#fore').toggle('fade', 4000);
-        $('#logo').show();
-       
-       // progressbar.progressbar('destroy');
-        
-       // $('#fore').remove();
-        
-    }else{
-        
-   var p=$('#prog').progressbar('value');
-   $('#prog').progressbar('value', p-1);
-   setTimeout(prog3, 100);
-        
-    }
-    
-    
-}
-setTimeout(prog3, 100);
-      
-      
-      
-      
+      }else if(url== 'format 0' && codeprog1==7){
+      		$('#end').html('End: <br>Good Luck, Mr. Smith:<br>The clippy virus it\'s gone forever.<br>Are you brave enough, to tell us it\'s been a good choice?');
+      		     $('#end').toggle('fade',2000);
+      		      $('#prog').toggle('fade',3000);
+      		      $('#prog').progressbar('value', 0);
+      		      $('#prog').addClass('progressbar');
+      		      $('#fore').toggle('fade',3000);
+        }else{
+			$("#mecode").show();
+			$('#dialogal').html('Error, no such file or directory...!.');
+			$('#dialogal').dialog('open');
       }
           
         
@@ -349,18 +313,13 @@ setTimeout(prog3, 100);
   var ret2 = 0;
    //console.log(fu);
    //console.log(ret);
-   if(url == "0://Files/destroyme.code" && fu.toString() == ret.toString() &&codeprog1==3){
+   if(url == "0://Files/destroyme.code" && fu.toString() == ret.toString() && codeprog1==3){
      $("#dialogal").html("Saved, No Errors!");
      $("#dialogal").dialog("open");
      codeprog1 = 4;
    }else if(url == "0://Files/destroyme.code" && fu != ret && codeprog1 == 3){
      $("#dialogal").html("Errors in the code!");
     $("#dialogal").dialog("open");
-   }else if(url == "0://Files/destroyme.code" && fu.toString() == ret2.toString() && codeprog1 == 7){
-     $("#dialogal").html("Saved, No Errors!");
-     $("#dialogal").dialog("open");
-     codeprog1 = 8;
-     
    }else{
    $("#dialogal").html("I/O Error: File is corrupted or don't exist!");
     $("#dialogal").dialog("open");   
